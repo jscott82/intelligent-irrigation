@@ -1,0 +1,324 @@
+;///////////////////////////// CAPS /////////////////////////////////////
+[Caps]
+     
+	; Important to know this, because features may
+	; change with version updates. 
+	; This is a required setting.
+CapsVersionNumber=1.00
+;///////////////////////////// CAPS /////////////////////////////////////
+
+
+;///////////////////////////// BOARD //////////////////////////////////////
+[Board]
+
+	; This is a required setting.
+Manufacturer=ADAC
+	; This is a required setting for the 5532TTL Series Driver.
+MfgProductId=0xF0
+
+;----------------------------- MODEL DATA 
+
+    ; Standard model name.
+    ; This is a required setting.
+ModelString=5532TTL          
+
+;----------------------------- MODEL DATA  
+
+;----------------------------- DRIVER SUPPORTED DEVICE SUBSECTIONS  
+
+	; There's one entry here for each logical device
+	; (You would use ADC0, ADC1 if there were two 
+	; independent ADC sections).  
+
+	; Supports read 
+DinSubSectionSupported0=DIN0, 32, Software, NONE, NONE
+DinSubSectionSupported1=DIN1, 33, Software, NONE, NONE
+DinSubSectionSupported2=DIN2, 34, Software, NONE, NONE
+DinSubSectionSupported3=DIN3, 35, Software, NONE, NONE
+	; Supports write 
+DotSubSectionSupported0=DOT0, 64, Software, NONE, NONE 
+DotSubSectionSupported1=DOT1, 65, Software, NONE, NONE 
+DotSubSectionSupported2=DOT2, 66, Software, NONE, NONE 
+DotSubSectionSupported3=DOT3, 67, Software, NONE, NONE 
+
+;----------------------------- DRIVER SUPPORTED DEVICE SUBSECTIONS  
+
+
+;----------------------------- ADDRESSING DATA  
+     
+	; How the Boards I/O Base address is configured.
+	; This is a required setting.
+;	Software
+;	Plug&Play 
+;	Switch
+;	Fixed
+;	Jumper	   
+BaseAddressSelectMethod=Jumper
+     
+     
+	; Required for all BaseAddressSelectMethod except Plug&Play 
+MinBaseAddress=0x100       
+MaxBaseAddress=0x3F0
+
+ ; Used by configuration utility.
+;DefaultIoAddress=0x100
+
+    ; Number of 8-bit I/O address locations used 
+    ; (doesn't necess. mean you access them as bytes).
+;NumIoLocs=0x08   NOT CURRENTLY USED    
+          
+;----------------------------- ADDRESSING DATA
+
+;///////////////////////////// BOARD //////////////////////////////////////
+
+
+;///////////////////////////// DRIVER /////////////////////////////////////
+[Driver]
+     
+	; Important to know this, because features may
+	; change with version updates. 
+	; This is a required setting.
+DriverVersionNumber=1.00
+
+	; Filename of the boards device driver.
+	; This is a required setting.
+DevDrvName=5532TTL.DLL       
+
+;----------------------------- DRIVER VERSION 
+
+	; Does the driver support versioning.
+;	Default=NO
+DriverVersionSupport=YES
+
+;----------------------------- DRIVER VERSION  
+
+;///////////////////////////// DRIVER /////////////////////////////////////
+
+
+
+;///////////////////////////// DIN0 /////////////////////////////////////
+[DIN0]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;----------------------------- CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;----------------------------- CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8 or 16 bit
+	; Note that port B software control is not avaliable when 
+	; set to 16 bit mode.
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+PortResolutionSel1=16, 16, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0xFFFF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DIN0 /////////////////////////////////////
+
+;///////////////////////////// DIN1 /////////////////////////////////////
+[DIN1]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;----------------------------- CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;----------------------------- CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0x00FF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DIN1 /////////////////////////////////////
+
+;///////////////////////////// DIN2 /////////////////////////////////////
+[DIN2]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;----------------------------- CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;----------------------------- CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8 or 16 bit
+	; Note that port D software control is not avaliable when 
+	; set to 16 bit mode.
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+PortResolutionSel1=16, 16, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0xFFFF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DIN2 /////////////////////////////////////
+
+;///////////////////////////// DIN3 /////////////////////////////////////
+[DIN3]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;----------------------------- CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;----------------------------- CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0x00FF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DIN3 /////////////////////////////////////
+
+
+;///////////////////////////// DOT0 /////////////////////////////////////
+[DOT0]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;-----------------------------CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;-----------------------------CYCLE MODE  
+
+;----------------------------- HANDSHAKING 
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8 or 16 bit
+	; Note that port B software control is not avaliable when 
+	; set to 16 bit mode.
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+PortResolutionSel1=16, 16, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0xFFFF    
+
+;----------------------------- PORT RESOLUTION
+
+;----------------------------- BUFFERS  
+
+;///////////////////////////// DOT0 /////////////////////////////////////
+
+;///////////////////////////// DOT1 /////////////////////////////////////
+[DOT1]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;-----------------------------CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;-----------------------------CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0x00FF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DOT1 /////////////////////////////////////
+
+;///////////////////////////// DOT2 /////////////////////////////////////
+[DOT2]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;-----------------------------CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;-----------------------------CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8 or 16 bit
+	; Note that port D software control is not avaliable when 
+	; set to 16 bit mode.
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+PortResolutionSel1=16, 16, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0xFFFF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DOT2 /////////////////////////////////////
+
+;///////////////////////////// DOT3 /////////////////////////////////////
+[DOT3]
+;----------------------------- TRANSFER METHODS  
+	; This is a required setting.
+DataTransferMethodSel0=SOFTWARE, 0x0001, Software, NONE, NONE
+
+;----------------------------- TRANSFER METHODS  
+
+;-----------------------------CYCLE MODE  
+
+	; This is a required setting.
+CycleModeSel0=SINGLE_CYCLE, 0x0001, Software, NONE, NONE
+
+;-----------------------------CYCLE MODE  
+
+;----------------------------- PORT RESOLUTION
+	; Options:  8
+PortResolutionSel0=8, 8, Software, NONE, NONE    
+
+MinPortMask=0x0001    
+MaxPortMask=0x00FF    
+
+;----------------------------- PORT RESOLUTION
+
+;///////////////////////////// DOT3 /////////////////////////////////////
+
+

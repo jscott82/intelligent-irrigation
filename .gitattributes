@@ -1,0 +1,16 @@
+* text=auto eol=lf
+# Visual Basic 6 needs Windows line endings to open these
+legacy/** text eol=crlf
+*.frx binary
+*.reg binary
+*.CAP binary
+*.WMF binary
+*.wmf binary
+*.jpg binary
+*.gif binary
+*.png binary
+*.otf binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary

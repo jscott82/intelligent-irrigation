@@ -1,0 +1,37 @@
+.OPTION EXPLICIT
+.Set Cabinet=off
+.Set Compress=off
+.Set MaxDiskSize=CDROM
+.Set ReservePerCabinetSize=6144
+.Set DiskDirectoryTemplate=".."
+.Set CompressionType=MSZIP
+.Set CompressionLevel=7
+.Set CompressionMemory=21
+.Set CabinetNameTemplate="IrrigationMaster1-1.CAB"
+"Setup.Lst"
+"setup.exe"
+.Set Cabinet=on
+.Set Compress=on
+"IrrigationMaster1-1.exe"
+"MSVBVM60.DLL"
+"OLEAUT32.DLL"
+"olepro32.dll"
+"ASYCFILT.DLL"
+"STDOLE2.TLB"
+"COMCAT.DLL"
+"MSWINSCK.OCX"
+"MSCOMCTL.OCX"
+"MSSTDFMT.DLL"
+"dao350.dll"
+"msjet35.dll"
+"msjter35.dll"
+"msjint35.dll"
+"VBAJET32.DLL"
+"EXPSRV.DLL"
+"msrd2x35.dll"
+"msrepl35.dll"
+"MSVCRT40.DLL"
+"VB5DB.DLL"
+"SETUP1.EXE"
+"VB6STKIT.DLL"
+"ST6UNST.EXE"

@@ -1,0 +1,10 @@
+# build output
+controller/build/
+*.class
+*.war
+*.o
+*.bin
+*.so
+
+# runtime data the controller writes
+*.tmp

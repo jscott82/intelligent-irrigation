@@ -1,0 +1,19 @@
+REGEDIT4
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\a5532ttl]
+"Type"=dword:00000001
+"Start"=dword:00000002
+"Group"="Extended Base"
+"ErrorControl"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\a5532ttl\Parameters]
+"TraceDevice"=dword:00000002
+"TraceOutputLevel"=dword:00000000
+"TraceBreakLevel"=dword:00000005
+"BreakOnEntry"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\a5532ttl\Devices\a5532ttlDevice\0]
+"BusNumber"=dword:00000000
+"BusSlot"=dword:00000000
+"IoPortRange0_low"=dword:00000100
+
