@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<zoneList>
+    <Zone id="100">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Front Left (Driveway)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>7</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>72</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>242</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="101">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Front Right (Steve)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>73</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>227</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="102">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Front Close (Inside sidewalk)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>86</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>243</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="103">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Side Right</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>78</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>250</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="104">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Rear Right (Fence)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>80</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>236</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="105">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Rear Far (Crepe Myrtles)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>74</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>231</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="106">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Rear Far (fountain)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>22</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>233</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="107">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Rear Close (Patio)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>81</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>240</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="108">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Rear Left (The odd one)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>61</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>250</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="109">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Spray - Rear Shed</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>5</FlowRate>
+        <GPIONumber>9</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>60</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>35</TemperatureLimit>
+        <ValveCurrent>278</ValveCurrent>
+        <WindSpeedLimit>30</WindSpeedLimit>
+    </Zone>
+    <Zone id="200">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Drip - Mailbox</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>70</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>30</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>32</TemperatureLimit>
+        <ValveCurrent>288</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="201">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Drip - Front Shrubs (Garage)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>88</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>30</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>32</TemperatureLimit>
+        <ValveCurrent>242</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="202">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Drip - Front Shrubs (guest room)</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>76</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>30</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>32</TemperatureLimit>
+        <ValveCurrent>236</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="203">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Drip - Rear Shrubs</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>8</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>30</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>32</TemperatureLimit>
+        <ValveCurrent>242</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="300">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Fountain Fill</Description>
+        <Enabled>false</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>87</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>15</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>32</TemperatureLimit>
+        <ValveCurrent>228</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="301">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Drip - Rear Planters</Description>
+        <Enabled>true</Enabled>
+        <FillTime>5</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>10</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>10</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>30</SoakTime>
+        <TemperatureLimit>32</TemperatureLimit>
+        <ValveCurrent>221</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="400">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Landscape Lighting - Front</Description>
+        <Enabled>true</Enabled>
+        <FillTime>0</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>27</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>1440</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>0</SoakTime>
+        <TemperatureLimit>-100</TemperatureLimit>
+        <ValveCurrent>10</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+    <Zone id="401">
+        <DeliveryRate>0.0</DeliveryRate>
+        <Description>Landscape Lighting - Rear</Description>
+        <Enabled>true</Enabled>
+        <FillTime>0</FillTime>
+        <FlowRate>0</FlowRate>
+        <GPIONumber>75</GPIONumber>
+        <LastAction>false</LastAction>
+        <LastActionDate></LastActionDate>
+        <LastRunAmount>0</LastRunAmount>
+        <MaxTime>1440</MaxTime>
+        <SensorID>0</SensorID>
+        <SoakTime>0</SoakTime>
+        <TemperatureLimit>-100</TemperatureLimit>
+        <ValveCurrent>10</ValveCurrent>
+        <WindSpeedLimit>100</WindSpeedLimit>
+    </Zone>
+</zoneList>

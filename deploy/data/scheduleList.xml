@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<scheduleList>
+    <Schedule id="1000">
+        <AllowedDays>___x_x_</AllowedDays>
+        <Description>Turf-Normal Timed Watering</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>23:59</ForcedEndTime>
+        <Job>10002</Job>
+        <Job>10102</Job>
+        <Job>10202</Job>
+        <Job>10302</Job>
+        <Job>10402</Job>
+        <Job>10502</Job>
+        <Job>10602</Job>
+        <Job>10702</Job>
+        <Job>10802</Job>
+        <Job>10902</Job>
+        <LastRunDate>2024-09-06T05:00:00.986-04:00</LastRunDate>
+        <StartTime>05:00</StartTime>
+    </Schedule>
+    <Schedule id="2000">
+        <AllowedDays>_x_x_x_</AllowedDays>
+        <Description>Flower Beds-Normal Timed Watering</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>11:00</ForcedEndTime>
+        <Job>20007</Job>
+        <Job>20107</Job>
+        <Job>20207</Job>
+        <Job>30107</Job>
+        <LastRunDate>2021-06-04T05:00:00.660-04:00</LastRunDate>
+        <StartTime>05:00</StartTime>
+    </Schedule>
+    <Schedule id="3002">
+        <AllowedDays>xxxxxxx</AllowedDays>
+        <Description>Fountain Fill</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>09:00</ForcedEndTime>
+        <Job>30099</Job>
+        <LastRunDate>2016-01-01T00:00:00-04:00</LastRunDate>
+        <StartTime>05:00</StartTime>
+    </Schedule>
+    <Schedule id="4000">
+        <AllowedDays>xxxxxxx</AllowedDays>
+        <Description>Landscape Lighting - Front</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>Sunrise</ForcedEndTime>
+        <Job>40007</Job>
+        <LastRunDate>2021-09-29T19:10:01.018-04:00</LastRunDate>
+        <StartTime>Sunset</StartTime>
+    </Schedule>
+    <Schedule id="4001">
+        <AllowedDays>xxxxxxx</AllowedDays>
+        <Description>Landscape Lighting - Rear</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>23:00</ForcedEndTime>
+        <Job>40107</Job>
+        <LastRunDate>2016-08-23T20:01:00.976-04:00</LastRunDate>
+        <StartTime>Sunset</StartTime>
+    </Schedule>
+    <Schedule id="1001">
+        <AllowedDays>xxxxxxx</AllowedDays>
+        <Description>Blowout</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>23:59</ForcedEndTime>
+        <Job>10099</Job>
+        <Job>10199</Job>
+        <Job>10299</Job>
+        <Job>10399</Job>
+        <Job>10499</Job>
+        <Job>10599</Job>
+        <Job>10699</Job>
+        <Job>10799</Job>
+        <Job>10899</Job>
+        <Job>10999</Job>
+        <Job>20099</Job>
+        <Job>20199</Job>
+        <Job>20299</Job>
+        <Job>20399</Job>
+        <Job>30099</Job>
+        <Job>30199</Job>
+        <LastRunDate>2016-07-11T00:00:00-04:00</LastRunDate>
+        <StartTime>23:58</StartTime>
+    </Schedule>
+    <Schedule id="1003">
+        <AllowedDays>xxxxxxx</AllowedDays>
+        <Description>Seed Starter - Early Morning</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>09:00</ForcedEndTime>
+        <Job>10010</Job>
+        <Job>10110</Job>
+        <Job>10210</Job>
+        <Job>10310</Job>
+        <Job>10410</Job>
+        <Job>10510</Job>
+        <Job>10610</Job>
+        <Job>10710</Job>
+        <Job>10810</Job>
+        <Job>10910</Job>
+        <LastRunDate>2026-03-15T07:34:00.531-04:00</LastRunDate>
+        <StartTime>Sunrise</StartTime>
+    </Schedule>
+    <Schedule id="1004">
+        <AllowedDays>xxxxxxx</AllowedDays>
+        <Description>Seed Starter - Afternoon</Description>
+        <Enabled>false</Enabled>
+        <ForcedEndTime>Sunset</ForcedEndTime>
+        <Job>10010</Job>
+        <Job>10110</Job>
+        <Job>10210</Job>
+        <Job>10310</Job>
+        <Job>10410</Job>
+        <Job>10510</Job>
+        <Job>10610</Job>
+        <Job>10710</Job>
+        <Job>10810</Job>
+        <Job>10910</Job>
+        <LastRunDate>2025-03-19T15:00:00.491-04:00</LastRunDate>
+        <StartTime>15:00</StartTime>
+    </Schedule>
+</scheduleList>

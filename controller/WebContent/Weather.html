@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+
+  <meta http-equiv="Access-Control-Allow-Origin" content="*" />
+  
+  <title>Intelligent Irrigation</title>
+  <link rel="icon" href="images/water-droplet-icon.jpg">
+  <link rel="stylesheet" href="font-awesome/css/font-awesome.min.css">
+  <link href="bootstrap-4.0.0-alpha.2/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/core.css">
+
+</head>
+
+<body onload="refreshWeatherTable()">
+  <div class="container">
+    
+    <!-- /navbar -->
+    <nav class="navbar navbar-fixed-top navbar-dark">
+      <a class="navbar-brand" href="#">Intelligent Irrigation</a>
+      <button class="navbar-toggler hidden-sm-up pull-right" type="button" data-toggle="collapse" data-target="#navbar-header" aria-controls="navbar-header">&#9776;</button>
+	  <div class="collapse navbar-toggleable-xs" id="navbar-header">
+        <ul class="nav navbar-nav pull-right">
+          <li class="nav-item"><a class="nav-link" href="Home.html">Home </a></li>
+          <li class="nav-item active"><a class="nav-link" href="#">Weather</a></li>
+          <li class="nav-item"><a class="nav-link" href="Schedules.html">Sched</a></li>
+          <li class="nav-item"><a class="nav-link" href="Jobs.html">Jobs</a></li>
+          <li class="nav-item"><a class="nav-link" href="Zones.html">Zones</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Jobs Table -->
+    <div class="table-responsive">
+      <table id="jobTable" class="table table-striped">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Temp</th>
+            <th>POP</th>
+            <th>Qty</th>
+            <th>Dew</th>  
+            <th>Hum</th>
+            <th>Wind</th>
+            <th>Cloud</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- Error Modal -->
+    <div class="modal fade" id="errorModal" >
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div class="alert alert-danger" role="alert" id="errorModalHeader">...</div>
+          </div>
+          <div class="modal-body">
+            <p ID="errorModalBody"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+          </div>
+        </div><!-- /.modal-content -->
+      </div><!-- /.modal-dialog -->
+    </div><!-- /.modal -->
+
+  </div> <!-- /container -->
+
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <!-- Workaround for Tether dependency bug -->
+  <script> window.Tether = function () {}; </script>
+  <script src="js/jquery-2.2.4.min.js" type="text/javascript"></script>
+  <script src="bootstrap-4.0.0-alpha.2/js/bootstrap.min.js" type="text/javascript"></script>
+  <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+  <script src="js/ie10-viewport-bug-workaround.js" type="text/javascript"></script>
+  <script src="js/core.js" type="text/javascript"></script>
+  <script src="js/weather.js" type="text/javascript"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+@CHARSET "ISO-8859-1";
+body {
+    padding-top: 70px;
+    /* background-color: #EEEEEE */
+}
+
+.navbar{
+	/* background-color: #343434; */
+	background-color: #428bca;
+}
+
+.card{
+	background-color: #727272;
+}

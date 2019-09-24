@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<jobList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<Jobs>
+		<Job id="10099">
+			<Description>Front Left - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>100</ZoneID>
+		</Job>
+		<Job id="10010">
+			<Description>Front Left - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>100</ZoneID>
+		</Job>
+		<Job id="10002">
+			<Description>Front Left - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>30</RunTime>
+			<ZoneID>100</ZoneID>
+		</Job>
+		<Job id="10199">
+			<Description>Front Right - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>101</ZoneID>
+		</Job>
+		<Job id="10110">
+			<Description>Front Right - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>101</ZoneID>
+		</Job>
+		<Job id="10102">
+			<Description>Front Right - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>30</RunTime>
+			<ZoneID>101</ZoneID>
+		</Job>
+		<Job id="10299">
+			<Description>Front Close - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>102</ZoneID>
+		</Job>
+		<Job id="10210">
+			<Description>Front Close - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>102</ZoneID>
+		</Job>
+		<Job id="10202">
+			<Description>Front Close - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>15</RunTime>
+			<ZoneID>102</ZoneID>
+		</Job>
+		<Job id="10399">
+			<Description>Side Right -  Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>103</ZoneID>
+		</Job>
+		<Job id="10310">
+			<Description>Side Right - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>103</ZoneID>
+		</Job>
+		<Job id="10302">
+			<Description>Side Right - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>15</RunTime>
+			<ZoneID>103</ZoneID>
+		</Job>
+		<Job id="10499">
+			<Description>Rear Right - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>104</ZoneID>
+		</Job>
+		<Job id="10410">
+			<Description>Rear Right - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>104</ZoneID>
+		</Job>
+		<Job id="10402">
+			<Description>Rear Right - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>30</RunTime>
+			<ZoneID>104</ZoneID>
+		</Job>
+		<Job id="10599">
+			<Description>Rear Far - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>105</ZoneID>
+		</Job>
+		<Job id="10510">
+			<Description>Rear Far - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>105</ZoneID>
+		</Job>
+		<Job id="10502">
+			<Description>Rear Far - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>30</RunTime>
+			<ZoneID>105</ZoneID>
+		</Job>
+		<Job id="10699">
+			<Description>Rear Fountain - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>106</ZoneID>
+		</Job>
+		<Job id="10610">
+			<Description>Rear Fountain - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>106</ZoneID>
+		</Job>
+		<Job id="10602">
+			<Description>Rear Fountain - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>15</RunTime>
+			<ZoneID>106</ZoneID>
+		</Job>
+		<Job id="10799">
+			<Description>Rear Close - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>107</ZoneID>
+		</Job>
+		<Job id="10710">
+			<Description>Rear Close - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>107</ZoneID>
+		</Job>
+		<Job id="10702">
+			<Description>Rear Close - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>15</RunTime>
+			<ZoneID>107</ZoneID>
+		</Job>
+		<Job id="10899">
+			<Description>Rear left - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>108</ZoneID>
+		</Job>
+		<Job id="10810">
+			<Description>Rear left - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>108</ZoneID>
+		</Job>
+		<Job id="10802">
+			<Description>Rear left - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>30</RunTime>
+			<ZoneID>108</ZoneID>
+		</Job>
+		<Job id="10999">
+			<Description>Rear Shed - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>109</ZoneID>
+		</Job>
+		<Job id="10910">
+			<Description>Rear Shed - Seed</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>109</ZoneID>
+		</Job>
+		<Job id="10902">
+			<Description>Rear Shed - Fixed BiWeekly</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>30</RunTime>
+			<ZoneID>109</ZoneID>
+		</Job>
+		<Job id="20099">
+			<Description>Mailbox - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>200</ZoneID>
+		</Job>
+		<Job id="20007">
+			<Description>Mailbox - Daily</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>10</RunTime>
+			<ZoneID>200</ZoneID>
+		</Job>
+		<Job id="20199">
+			<Description>F Shrubs - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>201</ZoneID>
+		</Job>
+		<Job id="20107">
+			<Description>F Shrubs - Daily</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>10</RunTime>
+			<ZoneID>201</ZoneID>
+		</Job>
+		<Job id="20299">
+			<Description>F Shrubs (guest) - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>202</ZoneID>
+		</Job>
+		<Job id="20207">
+			<Description>F Shrubs (guest) - Daily</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>10</RunTime>
+			<ZoneID>202</ZoneID>
+		</Job>
+		<Job id="20399">
+			<Description>Rear Shrubs - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>203</ZoneID>
+		</Job>
+		<Job id="20307">
+			<Description>Rear Shrubs - Daily</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>10</RunTime>
+			<ZoneID>203</ZoneID>
+		</Job>
+		<Job id="30099">
+			<Description>Fountain Fill - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>300</ZoneID>
+		</Job>
+		<Job id="30007">
+			<Description>Fountain Fill - Daily</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>10</RunTime>
+			<ZoneID>300</ZoneID>
+		</Job>
+		<Job id="30199">
+			<Description>Rear Planters - Blowout</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1</RunTime>
+			<ZoneID>301</ZoneID>
+		</Job>
+		<Job id="30107">
+			<Description>Rear Planters - Daily</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>5</RunTime>
+			<ZoneID>301</ZoneID>
+		</Job>
+		<Job id="40007">
+			<Description>Lighting Front</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1440</RunTime>
+			<ZoneID>400</ZoneID>
+		</Job>
+		<Job id="40107">
+			<Description>Lighting Rear</Description>
+			<HighPriority>false</HighPriority>
+			<JobType>400</JobType>
+			<RunTime>1440</RunTime>
+			<ZoneID>401</ZoneID>
+		</Job>
+	</Jobs>
+</jobList>
