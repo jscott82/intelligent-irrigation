@@ -8,3 +8,9 @@ controller/build/
 
 # runtime data the controller writes
 *.tmp
+
+# old Eclipse project files
+.project
+.classpath
+.cproject
+.settings/
