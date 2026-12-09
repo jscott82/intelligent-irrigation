@@ -1,0 +1,4 @@
+
+public class eto2 {
+
+}
